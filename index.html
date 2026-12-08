@@ -4,8 +4,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mohith Anumula — Software Engineer</title>
-  <meta name="description" content="Portfolio of Mohith Anumula, software engineer.">
+  <title>Mohith Kumar Anumula — AI &amp; Cloud Engineer</title>
+  <meta name="description"
+    content="Portfolio of Mohith Kumar Anumula, MSc Computing graduate in Dublin working with AI, machine learning and cloud.">
   <meta name="theme-color" content="#050505">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -605,12 +606,12 @@
     /* skills */
     .skills-grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 1px;
       margin-top: 64px;
       background: var(--line);
       border: 1px solid var(--line);
-      max-width: 900px
+      max-width: 860px
     }
 
     .skill-group {
@@ -653,7 +654,7 @@
       color: #DCD6CF
     }
 
-    @media (max-width:900px) {
+    @media (max-width:760px) {
       .skills-grid {
         grid-template-columns: 1fr
       }
@@ -672,7 +673,7 @@
 
     .project {
       display: grid;
-      grid-template-columns: 80px minmax(0, 1fr) auto;
+      grid-template-columns: 80px minmax(0, 1fr);
       gap: 24px;
       align-items: start;
       padding: 36px 0;
@@ -842,6 +843,41 @@
       }
     }
 
+    .certs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1px;
+      margin-top: 20px;
+      background: var(--line);
+      border: 1px solid var(--line)
+    }
+
+    .cert {
+      background: rgba(5, 5, 5, .92);
+      padding: 24px 26px
+    }
+
+    .cert h3 {
+      margin: 0;
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: 24px;
+      line-height: 1.15
+    }
+
+    .cert span {
+      display: block;
+      margin-top: 6px;
+      color: var(--wine-hi);
+      font-size: 14px
+    }
+
+    @media (max-width:760px) {
+      .certs {
+        grid-template-columns: 1fr
+      }
+    }
+
     /* contact */
     .contact {
       position: relative;
@@ -877,7 +913,9 @@
       display: inline-block;
       margin-top: 36px;
       font-family: var(--serif);
-      font-size: clamp(28px, 3.4vw, 46px);
+      font-size: clamp(22px, 2.6vw, 38px);
+      overflow-wrap: anywhere;
+      max-width: 100%;
       text-decoration: none;
       border-bottom: 1px solid var(--wine-hi);
       line-height: 1.2
@@ -1025,7 +1063,7 @@
           <li><a href="#about">About</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#projects">Projects</a></li>
-          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -1053,11 +1091,11 @@
       <div class="glow" aria-hidden="true"></div>
       <div class="wrap hero-content">
         <span class="eyebrow reveal">Portfolio · 2026</span>
-        <h1 class="display reveal">Mohith<br><em>Anumula</em></h1>
-        <div class="role reveal"><b>Software Engineer</b><span>[City, Country]</span></div>
-        <!-- EDIT: one line from your résumé -->
-        <p class="lede reveal">[One line about what you build — e.g. I build fast, reliable web applications, from clean
-          interfaces to the APIs behind them.]</p>
+        <h1 class="display reveal">Mohith Kumar<br><em>Anumula</em></h1>
+        <div class="role reveal"><b>AI &amp; Cloud Engineer</b><span>MSc Computing</span><span>Dublin, Ireland</span>
+        </div>
+        <p class="lede reveal">I troubleshoot methodically from data to root cause, build machine-learning models in
+          Python, and automate deployments on Linux and the cloud.</p>
         <div class="ctas reveal">
           <a class="btn btn-solid" href="#projects">Explore My Work <svg viewBox="0 0 24 24" fill="none"
               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -1081,17 +1119,19 @@
       <div class="wrap about-content">
         <div class="about-text">
           <span class="eyebrow reveal">01 — About</span>
-          <h2 class="display reveal">Building things<br><em>that just work.</em></h2>
-          <!-- EDIT: short bio from your résumé -->
-          <p class="reveal">[Two or three sentences about you: what you studied, what you build, and the kind of
-            problems you enjoy solving.]</p>
-          <p class="reveal">[One sentence on what you're looking for next — a full-time role, an internship, or
-            freelance work.]</p>
+          <h2 class="display reveal">From data<br><em>to root cause.</em></h2>
+          <p class="reveal">I'm a recent engineering graduate with an MSc in Computing from Griffith College Dublin
+            (2026) and an Integrated M.Tech in Software Engineering from VIT Chennai.</p>
+          <p class="reveal">I diagnose problems methodically and follow structured procedures precisely. I use Python,
+            SQL and Excel to find patterns in data, including a machine-learning model that reached 91% accuracy, and
+            I'm comfortable on Linux with automated, repeatable processes.</p>
+          <p class="reveal">I'm a clear communicator and team player, quick to learn, and happy to travel for training.
+          </p>
           <div class="facts reveal">
-            <div class="fact"><span>Based in</span><b>[City]</b></div>
-            <div class="fact"><span>Focus</span><b>[Full-stack]</b></div>
-            <div class="fact"><span>Education</span><b>[Degree, University]</b></div>
-            <div class="fact"><span>Status</span><b>Open to work</b></div>
+            <div class="fact"><span>Based in</span><b>Dublin, Ireland</b></div>
+            <div class="fact"><span>Focus</span><b>AI, ML &amp; Cloud</b></div>
+            <div class="fact"><span>Education</span><b>MSc Computing, Griffith College</b></div>
+            <div class="fact"><span>Work status</span><b>Stamp 1G</b></div>
           </div>
         </div>
       </div>
@@ -1111,35 +1151,44 @@
         <div class="section-head">
           <span class="eyebrow reveal">02 — Skills</span>
           <h2 class="display reveal">The <em>toolkit.</em></h2>
-          <p class="lede reveal">Technologies I use to design, build and ship software.</p>
+          <p class="lede reveal">The methods and technologies I work with.</p>
         </div>
-        <!-- EDIT: only the skills on your résumé -->
         <div class="skills-grid">
           <div class="skill-group reveal"><span class="n">01</span>
-            <h3>Languages</h3>
+            <h3>Troubleshooting &amp; Diagnostics</h3>
             <ul>
-              <li>[Python]</li>
-              <li>[JavaScript]</li>
-              <li>[TypeScript]</li>
-              <li>[SQL]</li>
+              <li>Root-cause analysis</li>
+              <li>Structured procedures</li>
+              <li>Documentation</li>
             </ul>
           </div>
           <div class="skill-group reveal"><span class="n">02</span>
-            <h3>Frameworks</h3>
+            <h3>Data &amp; Predictive Analysis</h3>
             <ul>
-              <li>[React]</li>
-              <li>[Node.js]</li>
-              <li>[Express]</li>
-              <li>[Tailwind]</li>
+              <li>Python</li>
+              <li>SQL</li>
+              <li>Microsoft Excel</li>
+              <li>Data analysis</li>
+              <li>Machine learning</li>
             </ul>
           </div>
           <div class="skill-group reveal"><span class="n">03</span>
-            <h3>Tools &amp; Cloud</h3>
+            <h3>Systems &amp; Cloud</h3>
             <ul>
-              <li>[Git]</li>
-              <li>[Docker]</li>
-              <li>[AWS]</li>
-              <li>[PostgreSQL]</li>
+              <li>Linux</li>
+              <li>Bash scripting</li>
+              <li>Docker</li>
+              <li>Kubernetes</li>
+              <li>AWS</li>
+              <li>CI/CD pipelines</li>
+              <li>Git / GitHub</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal"><span class="n">04</span>
+            <h3>AI</h3>
+            <ul>
+              <li>Large language models (LLMs)</li>
+              <li>Retrieval-augmented generation (RAG)</li>
             </ul>
           </div>
         </div>
@@ -1161,47 +1210,65 @@
           <div class="section-head">
             <span class="eyebrow reveal">03 — Projects</span>
             <h2 class="display reveal">Selected <em>work.</em></h2>
-            <p class="lede reveal">A few things I've designed and built.</p>
+            <p class="lede reveal">Things I've designed and built, from cloud infrastructure to machine learning.</p>
           </div>
           <div class="projects-list">
-            <!-- EDIT: real projects only. Remove a link if it doesn't exist. -->
             <article class="project reveal">
               <span class="num">01</span>
               <div>
-                <h3>[Project name]</h3>
-                <p>[What it does, the problem it solves and what you built.]</p>
-                <div class="tags"><span>[React]</span><span>[Node.js]</span><span>[MongoDB]</span></div>
-                <span class="status">[Completed · 2025]</span>
+                <h3>Mini UPI – Payment System</h3>
+                <p>A UPI-style payment system that simulates peer-to-peer money transfers, built to run reliably with
+                  minimal downtime. Every change is built, tested and deployed through automated, repeatable pipelines,
+                  catching faults before they reach users.</p>
+                <div class="tags"><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>CI/CD</span>
+                </div>
+                <span class="status">In progress</span>
               </div>
-              <div class="links"><a href="#">Live ↗</a><a href="#">Code ↗</a></div>
             </article>
             <article class="project reveal">
               <span class="num">02</span>
               <div>
-                <h3>[Project name]</h3>
-                <p>[What it does, the problem it solves and what you built.]</p>
-                <div class="tags"><span>[Python]</span><span>[FastAPI]</span></div>
-                <span class="status">[Prototype · 2025]</span>
+                <h3>Crop &amp; Fertilizer Recommendation</h3>
+                <p>Analysed environmental measurements (N, P, K, pH, temperature, humidity and rainfall) to find
+                  patterns and support decisions. Compared models on accuracy and selected Random Forest, reaching 91%
+                  accuracy.</p>
+                <div class="tags"><span>Python</span><span>Machine Learning</span><span>Random Forest</span></div>
+                <span class="status">Academic project · VIT Chennai</span>
               </div>
-              <div class="links"><a href="#">Code ↗</a></div>
             </article>
             <article class="project reveal">
               <span class="num">03</span>
               <div>
-                <h3>[Project name]</h3>
-                <p>[What it does, the problem it solves and what you built.]</p>
-                <div class="tags"><span>[TypeScript]</span><span>[Next.js]</span></div>
-                <span class="status">[Completed · 2024]</span>
+                <h3>Offline AI Chatbot</h3>
+                <p>My MSc dissertation: an AI model set up and running on local hardware with no cloud connection, using
+                  retrieval-augmented generation and responding within seconds.</p>
+                <div class="tags"><span>Python</span><span>FastAPI</span><span>Ollama</span><span>RAG</span></div>
+                <span class="status">MSc dissertation · Griffith College · 2026</span>
               </div>
-              <div class="links"><a href="#">Live ↗</a><a href="#">Code ↗</a></div>
+            </article>
+            <article class="project reveal">
+              <span class="num">04</span>
+              <div>
+                <h3>Online Voting System</h3>
+                <p>A secure web application with credential-based login that enforces one vote per user.</p>
+                <div class="tags">
+                  <span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>SQL</span>
+                </div>
+                <span class="status">Academic project · VIT Chennai</span>
+              </div>
             </article>
           </div>
+          <p class="reveal" style="margin-top:32px"><a class="btn btn-line" href="https://github.com/mohithanumula"
+              target="_blank" rel="noopener">More on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M8 7h9v9" />
+              </svg></a></p>
         </div>
       </div>
     </section>
 
-    <!-- ================= EXPERIENCE & EDUCATION ================= -->
-    <section class="section" id="experience">
+    <!-- ================= EDUCATION & CERTIFICATIONS ================= -->
+    <section class="section" id="education">
       <div class="anchor r" aria-hidden="true">
         <div class="media" data-media data-lazy>
           <video muted loop playsinline preload="none">
@@ -1212,42 +1279,39 @@
       </div>
       <div class="wrap">
         <div class="section-head">
-          <span class="eyebrow reveal">04 — Experience</span>
-          <h2 class="display reveal">Where I've <em>been.</em></h2>
+          <span class="eyebrow reveal">04 — Education</span>
+          <h2 class="display reveal">Always <em>learning.</em></h2>
         </div>
-        <!-- EDIT: from your résumé -->
         <div class="timeline">
           <div class="item reveal">
-            <div class="when">[2025 — Present]</div>
+            <div class="when">Feb 2025 — Sep 2026</div>
             <div>
-              <h3>[Job title]</h3>
-              <div class="where">[Company]</div>
-              <p>[What you worked on and what you achieved.]</p>
+              <h3>MSc in Computing</h3>
+              <div class="where">Griffith College Dublin · Dublin, Ireland</div>
+              <p>AI, Machine Learning and Cloud Computing. Dissertation: Offline AI Chatbot.</p>
             </div>
           </div>
           <div class="item reveal">
-            <div class="when">[2024]</div>
+            <div class="when">Jul 2019 — May 2024</div>
             <div>
-              <h3>[Internship title]</h3>
-              <div class="where">[Company]</div>
-              <p>[What you worked on and what you achieved.]</p>
+              <h3>Integrated M.Tech in Software Engineering</h3>
+              <div class="where">VIT Chennai · Chennai, India</div>
+              <p>CGPA 7.5 / 10</p>
             </div>
           </div>
-          <p class="label reveal">Education</p>
-          <div class="item reveal">
-            <div class="when">[2020 — 2024]</div>
-            <div>
-              <h3>[Degree]</h3>
-              <div class="where">[University]</div>
-              <p>[Grade, focus area or notable coursework — optional.]</p>
+          <p class="label reveal">Certifications</p>
+          <div class="certs">
+            <div class="cert reveal">
+              <h3>Fundamentals of Data Analytics</h3><span>Future Prime Skills</span>
             </div>
-          </div>
-          <p class="label reveal">Achievements</p>
-          <div class="item reveal">
-            <div class="when">[2024]</div>
-            <div>
-              <h3>[Award, certification or hackathon]</h3>
-              <div class="where">[Organisation]</div>
+            <div class="cert reveal">
+              <h3>Linux Commands and Shell Scripting</h3><span>IBM</span>
+            </div>
+            <div class="cert reveal">
+              <h3>Python</h3><span>University of Michigan</span>
+            </div>
+            <div class="cert reveal">
+              <h3>Career Essentials in Generative AI</h3><span>Microsoft &amp; LinkedIn</span>
             </div>
           </div>
         </div>
@@ -1266,13 +1330,13 @@
       <div class="wrap contact-content">
         <span class="eyebrow reveal">05 — Contact</span>
         <h2 class="display reveal">Let's build<br><em>something.</em></h2>
-        <p class="lede reveal" style="margin-top:22px">Open to roles, collaborations and interesting ideas.</p>
-        <!-- EDIT: your email -->
-        <a class="email reveal" href="mailto:you@example.com">you@example.com</a>
+        <p class="lede reveal" style="margin-top:22px">Open to graduate roles, collaborations and interesting ideas.</p>
+        <a class="email reveal" href="mailto:mohith.anumula2002@gmail.com">mohith.anumula2002@gmail.com</a>
         <div class="socials reveal">
-          <a class="btn btn-wine" href="mailto:you@example.com">Email me</a>
+          <a class="btn btn-wine" href="mailto:mohith.anumula2002@gmail.com">Email me</a>
+          <a class="btn btn-line" href="https://www.linkedin.com/in/mohith-anumula-a372b427b" target="_blank"
+            rel="noopener">LinkedIn</a>
           <a class="btn btn-line" href="https://github.com/mohithanumula" target="_blank" rel="noopener">GitHub</a>
-          <a class="btn btn-line" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
           <a class="btn btn-line" href="resume.pdf" target="_blank" rel="noopener">Résumé</a>
         </div>
       </div>
@@ -1281,7 +1345,7 @@
   </main>
 
   <footer>
-    <div class="wrap"><span>© <span id="year">2026</span> Mohith Anumula</span><a href="#top"
+    <div class="wrap"><span>© <span id="year">2026</span> Mohith Kumar Anumula</span><a href="#top"
         style="text-decoration:none">Back to top ↑</a></div>
   </footer>
 
@@ -1317,15 +1381,13 @@
          If a video file is missing or fails, the still image is shown instead. */
       const medias = [...document.querySelectorAll('[data-media]')];
       medias.forEach((m) => {
-        const v = m.querySelector('video'), src = v.querySelector('source');
-        const fail = () => m.classList.add('no-video');
-        src.addEventListener('error', fail); v.addEventListener('error', fail);
-        if (reduce) { v.removeAttribute('autoplay'); }
+        const v = m.querySelector('video');
+        m.classList.add('no-video');                                   // show the still right away…
+        v.addEventListener('loadeddata', () => m.classList.remove('no-video'));   // …and swap to the video once it's really there
+        if (reduce) v.removeAttribute('autoplay');
       });
-      // hero: if the file isn't there, switch to the still straight away
-      const heroMedia = medias[0], heroVideo = heroMedia.querySelector('video');
+      const heroVideo = medias[0].querySelector('video');
       heroVideo.addEventListener('loadeddata', () => { if (reduce) heroVideo.pause(); });
-      setTimeout(() => { if (heroVideo.readyState === 0) heroMedia.classList.add('no-video'); }, 4000);
 
       const vio = new IntersectionObserver((es) => es.forEach((e) => {
         const m = e.target, v = m.querySelector('video'), src = v.querySelector('source');
@@ -1333,9 +1395,8 @@
           if (src.dataset.src && !src.src.endsWith(src.dataset.src)) {
             src.src = src.dataset.src; v.load();
             if (m.dataset.frame) v.addEventListener('loadedmetadata', () => { v.currentTime = parseFloat(m.dataset.frame); }, { once: true });
-            setTimeout(() => { if (v.readyState === 0) m.classList.add('no-video'); }, 5000);
           }
-          if (!reduce && !m.classList.contains('no-video')) v.play().catch(() => { });
+          if (!reduce) v.play().catch(() => { });
         } else if (!v.paused) v.pause();
       }), { rootMargin: '200px 0px', threshold: 0.01 });
       medias.forEach((m) => vio.observe(m));
